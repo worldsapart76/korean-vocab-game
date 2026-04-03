@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node -e \"const v = require\\(''./src/data/vocabulary.json''\\); console.log\\(''count:'', v.length, ''last id:'', v[v.length-1].id\\)\")"
+    ]
+  }
+}

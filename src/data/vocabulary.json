@@ -1,0 +1,3194 @@
+[
+  {
+    "id": "word_0001",
+    "categoryIds": [
+      "classroom_expressions"
+    ],
+    "korean": "보세요",
+    "english": "Please look"
+  },
+  {
+    "id": "word_0002",
+    "categoryIds": [
+      "classroom_expressions"
+    ],
+    "korean": "스세요",
+    "english": "Please write"
+  },
+  {
+    "id": "word_0003",
+    "categoryIds": [
+      "classroom_expressions"
+    ],
+    "korean": "따리하세요",
+    "english": "Please follow"
+  },
+  {
+    "id": "word_0004",
+    "categoryIds": [
+      "classroom_expressions"
+    ],
+    "korean": "말해보세요",
+    "english": "Please speak"
+  },
+  {
+    "id": "word_0005",
+    "categoryIds": [
+      "classroom_expressions"
+    ],
+    "korean": "천천히 하세요",
+    "english": "Please speak slowly"
+  },
+  {
+    "id": "word_0006",
+    "categoryIds": [
+      "classroom_expressions"
+    ],
+    "korean": "읽으세요",
+    "english": "Please read"
+  },
+  {
+    "id": "word_0007",
+    "categoryIds": [
+      "classroom_expressions"
+    ],
+    "korean": "들으세요",
+    "english": "Please listen"
+  },
+  {
+    "id": "word_0008",
+    "categoryIds": [
+      "classroom_expressions"
+    ],
+    "korean": "얘기하세요",
+    "english": "Please speak (to each other)"
+  },
+  {
+    "id": "word_0009",
+    "categoryIds": [
+      "classroom_expressions"
+    ],
+    "korean": "물어보새요",
+    "english": "Please ask"
+  },
+  {
+    "id": "word_0010",
+    "categoryIds": [
+      "classroom_expressions"
+    ],
+    "korean": "한 번 더하세요",
+    "english": "Again"
+  },
+  {
+    "id": "word_0011",
+    "categoryIds": [
+      "classroom_expressions"
+    ],
+    "korean": "수고하셨습니다",
+    "english": "Hard work"
+  },
+  {
+    "id": "word_0012",
+    "categoryIds": [
+      "classroom_expressions"
+    ],
+    "korean": "가세요",
+    "english": "Please go"
+  },
+  {
+    "id": "word_0013",
+    "categoryIds": [
+      "classroom_expressions"
+    ],
+    "korean": "알겠어요?",
+    "english": "Understand?"
+  },
+  {
+    "id": "word_0014",
+    "categoryIds": [
+      "classroom_expressions"
+    ],
+    "korean": "아니요, 이해못 했어요",
+    "english": "No, I didn't understand."
+  },
+  {
+    "id": "word_0015",
+    "categoryIds": [
+      "classroom_expressions"
+    ],
+    "korean": "네, 알겠습니다",
+    "english": "Yes, I understand"
+  },
+  {
+    "id": "word_0016",
+    "categoryIds": [
+      "classroom_expressions"
+    ],
+    "korean": "안녕히 계세요",
+    "english": "Goodbye, to the one staying"
+  },
+  {
+    "id": "word_0017",
+    "categoryIds": [
+      "classroom_expressions"
+    ],
+    "korean": "안녱히 가세요",
+    "english": "Goodbye, to the one leaving"
+  },
+  {
+    "id": "word_0018",
+    "categoryIds": [
+      "weather"
+    ],
+    "korean": "날씨가 어때요?",
+    "english": "How is the weather?"
+  },
+  {
+    "id": "word_0019",
+    "categoryIds": [
+      "weather"
+    ],
+    "korean": "맑아요",
+    "english": "sunny"
+  },
+  {
+    "id": "word_0020",
+    "categoryIds": [
+      "weather"
+    ],
+    "korean": "즣아요",
+    "english": "good"
+  },
+  {
+    "id": "word_0021",
+    "categoryIds": [
+      "weather"
+    ],
+    "korean": "비가 와요",
+    "english": "rainy"
+  },
+  {
+    "id": "word_0022",
+    "categoryIds": [
+      "weather"
+    ],
+    "korean": "눈이 와요",
+    "english": "snowy"
+  },
+  {
+    "id": "word_0023",
+    "categoryIds": [
+      "weather"
+    ],
+    "korean": "흐려요",
+    "english": "cloudy"
+  },
+  {
+    "id": "word_0024",
+    "categoryIds": [
+      "weather"
+    ],
+    "korean": "더워요",
+    "english": "hot"
+  },
+  {
+    "id": "word_0025",
+    "categoryIds": [
+      "weather"
+    ],
+    "korean": "추워요",
+    "english": "cold"
+  },
+  {
+    "id": "word_0026",
+    "categoryIds": [
+      "weather"
+    ],
+    "korean": "바람이 불어요",
+    "english": "windy"
+  },
+  {
+    "id": "word_0027",
+    "categoryIds": [
+      "weather"
+    ],
+    "korean": "날씨가 어때요?",
+    "english": "How is the weather?"
+  },
+  {
+    "id": "word_0028",
+    "categoryIds": [
+      "condition_mood"
+    ],
+    "korean": "기분이 어때요?",
+    "english": "How's your mood?"
+  },
+  {
+    "id": "word_0029",
+    "categoryIds": [
+      "condition_mood"
+    ],
+    "korean": "어떻게 지내요?",
+    "english": "How are you doing?"
+  },
+  {
+    "id": "word_0030",
+    "categoryIds": [
+      "condition_mood"
+    ],
+    "korean": "어떻게 지내세요?",
+    "english": "How are you doing? - honorific"
+  },
+  {
+    "id": "word_0031",
+    "categoryIds": [
+      "condition_mood"
+    ],
+    "korean": "기분",
+    "english": "mood / feeling"
+  },
+  {
+    "id": "word_0032",
+    "categoryIds": [
+      "condition_mood"
+    ],
+    "korean": "기분이 어때요?",
+    "english": "How’s your mood?"
+  },
+  {
+    "id": "word_0033",
+    "categoryIds": [
+      "condition_mood"
+    ],
+    "korean": "어떻게 지내요?",
+    "english": "How are you doing?"
+  },
+  {
+    "id": "word_0034",
+    "categoryIds": [
+      "condition_mood"
+    ],
+    "korean": "어떻게 지내세요",
+    "english": "How are you doing? (honorific)"
+  },
+  {
+    "id": "word_0035",
+    "categoryIds": [
+      "condition_mood"
+    ],
+    "korean": "잘 지내요?",
+    "english": "Doing well?"
+  },
+  {
+    "id": "word_0036",
+    "categoryIds": [
+      "condition_mood"
+    ],
+    "korean": "잘 지내세요?",
+    "english": "Doing well? (honorific)"
+  },
+  {
+    "id": "word_0037",
+    "categoryIds": [
+      "condition_mood"
+    ],
+    "korean": "바빠요",
+    "english": "busy"
+  },
+  {
+    "id": "word_0038",
+    "categoryIds": [
+      "condition_mood"
+    ],
+    "korean": "피곤해요",
+    "english": "tired"
+  },
+  {
+    "id": "word_0039",
+    "categoryIds": [
+      "condition_mood"
+    ],
+    "korean": "힘들어요",
+    "english": "difficult / struggling"
+  },
+  {
+    "id": "word_0040",
+    "categoryIds": [
+      "condition_mood"
+    ],
+    "korean": "정신 없어요",
+    "english": "scattered / mentally busy"
+  },
+  {
+    "id": "word_0041",
+    "categoryIds": [
+      "condition_mood"
+    ],
+    "korean": "기분이 좋아요",
+    "english": "I feel good"
+  },
+  {
+    "id": "word_0042",
+    "categoryIds": [
+      "condition_mood"
+    ],
+    "korean": "행복해요",
+    "english": "happy"
+  },
+  {
+    "id": "word_0043",
+    "categoryIds": [
+      "condition_mood"
+    ],
+    "korean": "괜찮아요",
+    "english": "all right / okay"
+  },
+  {
+    "id": "word_0044",
+    "categoryIds": [
+      "condition_mood"
+    ],
+    "korean": "그저 그래요",
+    "english": "so-so / not bad"
+  },
+  {
+    "id": "word_0045",
+    "categoryIds": [
+      "taste"
+    ],
+    "korean": "맛이 어때요?",
+    "english": "How is the taste?"
+  },
+  {
+    "id": "word_0046",
+    "categoryIds": [
+      "taste"
+    ],
+    "korean": "맛",
+    "english": "taste / flavor"
+  },
+  {
+    "id": "word_0047",
+    "categoryIds": [
+      "taste"
+    ],
+    "korean": "맛이 어때요?",
+    "english": "How is the taste?"
+  },
+  {
+    "id": "word_0048",
+    "categoryIds": [
+      "taste"
+    ],
+    "korean": "매워요",
+    "english": "spicy"
+  },
+  {
+    "id": "word_0049",
+    "categoryIds": [
+      "taste"
+    ],
+    "korean": "달아요",
+    "english": "sweet"
+  },
+  {
+    "id": "word_0050",
+    "categoryIds": [
+      "taste"
+    ],
+    "korean": "써요",
+    "english": "bitter"
+  },
+  {
+    "id": "word_0051",
+    "categoryIds": [
+      "taste"
+    ],
+    "korean": "셔요",
+    "english": "Sour, vinegary, tart, acidic"
+  },
+  {
+    "id": "word_0052",
+    "categoryIds": [
+      "taste"
+    ],
+    "korean": "맛있어요",
+    "english": "delicious"
+  },
+  {
+    "id": "word_0053",
+    "categoryIds": [
+      "taste"
+    ],
+    "korean": "맛없어요",
+    "english": "not delicious"
+  },
+  {
+    "id": "word_0054",
+    "categoryIds": [
+      "taste"
+    ],
+    "korean": "싱거워요",
+    "english": "bland / needs salt"
+  },
+  {
+    "id": "word_0055",
+    "categoryIds": [
+      "taste"
+    ],
+    "korean": "짜요",
+    "english": "salty"
+  },
+  {
+    "id": "word_0056",
+    "categoryIds": [
+      "qualities"
+    ],
+    "korean": "싸요",
+    "english": "cheap"
+  },
+  {
+    "id": "word_0057",
+    "categoryIds": [
+      "qualities"
+    ],
+    "korean": "비싸요",
+    "english": "expensive"
+  },
+  {
+    "id": "word_0058",
+    "categoryIds": [
+      "qualities"
+    ],
+    "korean": "깨끗해요",
+    "english": "clean"
+  },
+  {
+    "id": "word_0059",
+    "categoryIds": [
+      "qualities"
+    ],
+    "korean": "더러워요",
+    "english": "dirty"
+  },
+  {
+    "id": "word_0060",
+    "categoryIds": [
+      "qualities"
+    ],
+    "korean": "좋아요",
+    "english": "good"
+  },
+  {
+    "id": "word_0061",
+    "categoryIds": [
+      "qualities"
+    ],
+    "korean": "싫어요",
+    "english": "dislike / don’t like"
+  },
+  {
+    "id": "word_0062",
+    "categoryIds": [
+      "qualities"
+    ],
+    "korean": "재미있어요",
+    "english": "fun / interesting"
+  },
+  {
+    "id": "word_0063",
+    "categoryIds": [
+      "qualities"
+    ],
+    "korean": "재미없어요",
+    "english": "not fun / uninteresting"
+  },
+  {
+    "id": "word_0064",
+    "categoryIds": [
+      "qualities"
+    ],
+    "korean": "맞아요",
+    "english": "right / correct"
+  },
+  {
+    "id": "word_0065",
+    "categoryIds": [
+      "qualities"
+    ],
+    "korean": "안 맞아요",
+    "english": "wrong / incorrect"
+  },
+  {
+    "id": "word_0066",
+    "categoryIds": [
+      "qualities"
+    ],
+    "korean": "쉬워요",
+    "english": "easy"
+  },
+  {
+    "id": "word_0067",
+    "categoryIds": [
+      "qualities"
+    ],
+    "korean": "어려워요",
+    "english": "difficult"
+  },
+  {
+    "id": "word_0068",
+    "categoryIds": [
+      "dimensions"
+    ],
+    "korean": "커요",
+    "english": "large"
+  },
+  {
+    "id": "word_0069",
+    "categoryIds": [
+      "dimensions"
+    ],
+    "korean": "작아요",
+    "english": "small"
+  },
+  {
+    "id": "word_0070",
+    "categoryIds": [
+      "dimensions"
+    ],
+    "korean": "높아요",
+    "english": "Tall (inanimate object)"
+  },
+  {
+    "id": "word_0071",
+    "categoryIds": [
+      "dimensions"
+    ],
+    "korean": "낮아요",
+    "english": "Short (inanimate object)"
+  },
+  {
+    "id": "word_0072",
+    "categoryIds": [
+      "dimensions"
+    ],
+    "korean": "많아요",
+    "english": "many"
+  },
+  {
+    "id": "word_0073",
+    "categoryIds": [
+      "dimensions"
+    ],
+    "korean": "적어요",
+    "english": "few"
+  },
+  {
+    "id": "word_0074",
+    "categoryIds": [
+      "dimensions"
+    ],
+    "korean": "넓어요",
+    "english": "Wide"
+  },
+  {
+    "id": "word_0075",
+    "categoryIds": [
+      "dimensions"
+    ],
+    "korean": "좁아요",
+    "english": "narrow"
+  },
+  {
+    "id": "word_0076",
+    "categoryIds": [
+      "dimensions"
+    ],
+    "korean": "두꺼워요",
+    "english": "Thick"
+  },
+  {
+    "id": "word_0077",
+    "categoryIds": [
+      "dimensions"
+    ],
+    "korean": "얇아요",
+    "english": "thin"
+  },
+  {
+    "id": "word_0078",
+    "categoryIds": [
+      "dimensions"
+    ],
+    "korean": "키가 작아요",
+    "english": "Short (people)"
+  },
+  {
+    "id": "word_0079",
+    "categoryIds": [
+      "dimensions"
+    ],
+    "korean": "키가 커요",
+    "english": "Tall (people)"
+  },
+  {
+    "id": "word_0080",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "빵(을) 먹어요",
+    "english": "eat bread"
+  },
+  {
+    "id": "word_0081",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "한국어(를) 공부해요",
+    "english": "study Korean"
+  },
+  {
+    "id": "word_0082",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "책(을) 읽어요",
+    "english": "read a book"
+  },
+  {
+    "id": "word_0083",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "커피(를) 마셔요",
+    "english": "drink coffee"
+  },
+  {
+    "id": "word_0084",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "도서관에서 공부해요",
+    "english": "study at a library"
+  },
+  {
+    "id": "word_0085",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "(누구한테) 전화해요",
+    "english": "make a phone call (to someone)"
+  },
+  {
+    "id": "word_0086",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "학교에서 와요",
+    "english": "come from school"
+  },
+  {
+    "id": "word_0087",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "학교에 가요",
+    "english": "go to school"
+  },
+  {
+    "id": "word_0088",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "자요",
+    "english": "sleep"
+  },
+  {
+    "id": "word_0089",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "아침(을) 먹어요",
+    "english": "have breakfast"
+  },
+  {
+    "id": "word_0090",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "점심(을) 먹어요",
+    "english": "have lunch"
+  },
+  {
+    "id": "word_0091",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "저녁(을) 먹어요",
+    "english": "have dinner"
+  },
+  {
+    "id": "word_0092",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "자전거(를) 타요",
+    "english": "ride a bike"
+  },
+  {
+    "id": "word_0093",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "스키(를) 타요",
+    "english": "ski"
+  },
+  {
+    "id": "word_0094",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "여행(을) 해요",
+    "english": "travel"
+  },
+  {
+    "id": "word_0095",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "영화(를) 봐요",
+    "english": "watch a movie"
+  },
+  {
+    "id": "word_0096",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "텔레비전(을) 봐요",
+    "english": "watch TV"
+  },
+  {
+    "id": "word_0097",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "골프(를) 쳐요",
+    "english": "play golf"
+  },
+  {
+    "id": "word_0098",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "테니스(를) 쳐요",
+    "english": "play tennis"
+  },
+  {
+    "id": "word_0099",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "피아노(를) 쳐요",
+    "english": "play the piano"
+  },
+  {
+    "id": "word_0100",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "기타(를) 쳐요",
+    "english": "play the guitar"
+  },
+  {
+    "id": "word_0101",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "신문(을) 봐요",
+    "english": "read a newspaper"
+  },
+  {
+    "id": "word_0102",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "운동(을) 해요",
+    "english": "exercise"
+  },
+  {
+    "id": "word_0103",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "등산(을) 해요",
+    "english": "hiking / climb mountains"
+  },
+  {
+    "id": "word_0104",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "수영(을) 해요",
+    "english": "swim"
+  },
+  {
+    "id": "word_0105",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "캠핑(을) 해요",
+    "english": "camp"
+  },
+  {
+    "id": "word_0106",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "소개해요",
+    "english": "introduce"
+  },
+  {
+    "id": "word_0107",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "일광욕(을) 해요",
+    "english": "bathe in the sun"
+  },
+  {
+    "id": "word_0108",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "친구를 만나요",
+    "english": "meet a friend"
+  },
+  {
+    "id": "word_0109",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "가르쳐요",
+    "english": "teach"
+  },
+  {
+    "id": "word_0110",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "기타(를) 쳐요",
+    "english": "play the guitar"
+  },
+  {
+    "id": "word_0111",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "졸업(을) 해요",
+    "english": "graduate"
+  },
+  {
+    "id": "word_0112",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "사진(을) 찍어요",
+    "english": "take a picture"
+  },
+  {
+    "id": "word_0113",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "결혼(을) 해요",
+    "english": "marry"
+  },
+  {
+    "id": "word_0114",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "뽀뽀해요",
+    "english": "kiss"
+  },
+  {
+    "id": "word_0115",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "진찰해요",
+    "english": "see a patient / examine"
+  },
+  {
+    "id": "word_0116",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "악수(를) 해요",
+    "english": "shake hands"
+  },
+  {
+    "id": "word_0117",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "그림(을) 그려요",
+    "english": "draw a picture"
+  },
+  {
+    "id": "word_0118",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "머리(를) 해요",
+    "english": "do one’s hair"
+  },
+  {
+    "id": "word_0119",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "___(을/를) 사요",
+    "english": "buy ___"
+  },
+  {
+    "id": "word_0120",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "차를 닦아요",
+    "english": "wash a car"
+  },
+  {
+    "id": "word_0121",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "운동(을) 해요",
+    "english": "exercise"
+  },
+  {
+    "id": "word_0122",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "전화(를) 해요",
+    "english": "make a phone call"
+  },
+  {
+    "id": "word_0123",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "신문(을) 봐요",
+    "english": "read a newspaper"
+  },
+  {
+    "id": "word_0124",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "영화(를) 봐요",
+    "english": "watch a movie"
+  },
+  {
+    "id": "word_0125",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "텔레비(를) 봐요",
+    "english": "watch TV"
+  },
+  {
+    "id": "word_0126",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "일어나다",
+    "english": "to get up"
+  },
+  {
+    "id": "word_0127",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "샤워를 하다",
+    "english": "to take a shower"
+  },
+  {
+    "id": "word_0128",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "목욕을 하다",
+    "english": "to take a bath"
+  },
+  {
+    "id": "word_0129",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "화장을 하다",
+    "english": "to put on make-up"
+  },
+  {
+    "id": "word_0130",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "면도를 하다",
+    "english": "to shave"
+  },
+  {
+    "id": "word_0131",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "머리를 감다",
+    "english": "to wash your hair"
+  },
+  {
+    "id": "word_0132",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "머리를 말리다",
+    "english": "to dry your hair"
+  },
+  {
+    "id": "word_0133",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "옷을 입다",
+    "english": "to get dressed"
+  },
+  {
+    "id": "word_0134",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "양치를 하다",
+    "english": "to brush your teeth"
+  },
+  {
+    "id": "word_0135",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "세수를 하다",
+    "english": "to wash your face"
+  },
+  {
+    "id": "word_0136",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "머리를 빗다",
+    "english": "to brush your hair"
+  },
+  {
+    "id": "word_0137",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "아침을 먹다",
+    "english": "to have breakfast"
+  },
+  {
+    "id": "word_0138",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "집안일을 하다",
+    "english": "to do the housework"
+  },
+  {
+    "id": "word_0139",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "출근을 하다",
+    "english": "to go to work"
+  },
+  {
+    "id": "word_0140",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "운전을 하다",
+    "english": "to drive"
+  },
+  {
+    "id": "word_0141",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "지각을 하다",
+    "english": "to arrive late"
+  },
+  {
+    "id": "word_0142",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "점심을 먹다",
+    "english": "to have lunch"
+  },
+  {
+    "id": "word_0143",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "퇴근을 하다",
+    "english": "to finish work"
+  },
+  {
+    "id": "word_0144",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "야근을 하다",
+    "english": "to work overtime"
+  },
+  {
+    "id": "word_0145",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "저녁을 만들다",
+    "english": "to cook dinner"
+  },
+  {
+    "id": "word_0146",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "커피를 마시다",
+    "english": "to have coffee"
+  },
+  {
+    "id": "word_0147",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "설거지를 하다",
+    "english": "to do the dishes"
+  },
+  {
+    "id": "word_0148",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "숙제를 하다",
+    "english": "to do homework"
+  },
+  {
+    "id": "word_0149",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "자러 가다",
+    "english": "to go to bed"
+  },
+  {
+    "id": "word_0150",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "가르쳐요 / 가르치다",
+    "english": "teach"
+  },
+  {
+    "id": "word_0151",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "그림(을) 그려요",
+    "english": "draw a picture"
+  },
+  {
+    "id": "word_0152",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "머리(를) 해요",
+    "english": "do one’s hair"
+  },
+  {
+    "id": "word_0153",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "졸업(을) 해요",
+    "english": "graduate"
+  },
+  {
+    "id": "word_0154",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "사진(을) 찍어요",
+    "english": "take a picture"
+  },
+  {
+    "id": "word_0155",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "결혼(을) 해요",
+    "english": "marry"
+  },
+  {
+    "id": "word_0156",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "기타(를) 쳐요",
+    "english": "play the guitar"
+  },
+  {
+    "id": "word_0157",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "뽀뽀해요",
+    "english": "kiss"
+  },
+  {
+    "id": "word_0158",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "진찰해요",
+    "english": "see a patient / examine"
+  },
+  {
+    "id": "word_0159",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "악수(를) 해요",
+    "english": "shake hands"
+  },
+  {
+    "id": "word_0160",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "소개해요",
+    "english": "introduce"
+  },
+  {
+    "id": "word_0161",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "일광욕(을) 해요",
+    "english": "bathe in the sun"
+  },
+  {
+    "id": "word_0162",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "친구를 만나요",
+    "english": "meet a friend"
+  },
+  {
+    "id": "word_0163",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "___(을/를) 사요",
+    "english": "buy ___"
+  },
+  {
+    "id": "word_0164",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "차를 닦아요",
+    "english": "wash a car"
+  },
+  {
+    "id": "word_0165",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "운동(을) 해요",
+    "english": "exercise"
+  },
+  {
+    "id": "word_0166",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "전화(를) 해요",
+    "english": "make a phone call"
+  },
+  {
+    "id": "word_0167",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "신문(을) 봐요",
+    "english": "read a newspaper"
+  },
+  {
+    "id": "word_0168",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "영화(를) 봐요",
+    "english": "watch a movie"
+  },
+  {
+    "id": "word_0169",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "장을 봐요",
+    "english": "Grocery Shopping"
+  },
+  {
+    "id": "word_0170",
+    "categoryIds": [
+      "activities"
+    ],
+    "korean": "텔레비전(을) 봐요",
+    "english": "watch TV"
+  },
+  {
+    "id": "word_0171",
+    "categoryIds": [
+      "lesson_1_conversation_1"
+    ],
+    "korean": "1학년",
+    "english": "freshman"
+  },
+  {
+    "id": "word_0172",
+    "categoryIds": [
+      "lesson_1_conversation_1"
+    ],
+    "korean": "2학년",
+    "english": "sophomore"
+  },
+  {
+    "id": "word_0173",
+    "categoryIds": [
+      "lesson_1_conversation_1"
+    ],
+    "korean": "3학년",
+    "english": "junior"
+  },
+  {
+    "id": "word_0174",
+    "categoryIds": [
+      "lesson_1_conversation_1"
+    ],
+    "korean": "4학년",
+    "english": "senior"
+  },
+  {
+    "id": "word_0175",
+    "categoryIds": [
+      "lesson_1_conversation_1"
+    ],
+    "korean": "과",
+    "english": "lesson / chapter"
+  },
+  {
+    "id": "word_0176",
+    "categoryIds": [
+      "lesson_1_conversation_1"
+    ],
+    "korean": "대학생",
+    "english": "college student"
+  },
+  {
+    "id": "word_0177",
+    "categoryIds": [
+      "lesson_1_conversation_1"
+    ],
+    "korean": "미국",
+    "english": "the United States"
+  },
+  {
+    "id": "word_0178",
+    "categoryIds": [
+      "lesson_1_conversation_1"
+    ],
+    "korean": "사람",
+    "english": "person / people"
+  },
+  {
+    "id": "word_0179",
+    "categoryIds": [
+      "lesson_1_conversation_1"
+    ],
+    "korean": "인사",
+    "english": "greeting"
+  },
+  {
+    "id": "word_0180",
+    "categoryIds": [
+      "lesson_1_conversation_1"
+    ],
+    "korean": "학년",
+    "english": "school year"
+  },
+  {
+    "id": "word_0181",
+    "categoryIds": [
+      "lesson_1_conversation_1"
+    ],
+    "korean": "학생",
+    "english": "student"
+  },
+  {
+    "id": "word_0182",
+    "categoryIds": [
+      "lesson_1_conversation_1"
+    ],
+    "korean": "한국",
+    "english": "Korea"
+  },
+  {
+    "id": "word_0183",
+    "categoryIds": [
+      "lesson_1_conversation_1"
+    ],
+    "korean": "저",
+    "english": "I (humble)"
+  },
+  {
+    "id": "word_0184",
+    "categoryIds": [
+      "lesson_1_conversation_1"
+    ],
+    "korean": "안녕하다",
+    "english": "to be well (“hi / hello / how are you”)"
+  },
+  {
+    "id": "word_0185",
+    "categoryIds": [
+      "lesson_1_conversation_1"
+    ],
+    "korean": "이다",
+    "english": "to be (copula / equation) (~이에요/예요)"
+  },
+  {
+    "id": "word_0186",
+    "categoryIds": [
+      "lesson_1_conversation_1"
+    ],
+    "korean": "도",
+    "english": "also / too (same or similar to previously stated)"
+  },
+  {
+    "id": "word_0187",
+    "categoryIds": [
+      "lesson_1_conversation_1"
+    ],
+    "korean": "은/는",
+    "english": "topic particle (“as for”) (also used to show change in topic)"
+  },
+  {
+    "id": "word_0188",
+    "categoryIds": [
+      "lesson_1_conversation_2"
+    ],
+    "korean": "선생님",
+    "english": "teacher"
+  },
+  {
+    "id": "word_0189",
+    "categoryIds": [
+      "lesson_1_conversation_2"
+    ],
+    "korean": "씨",
+    "english": "attached to a person’s name (courtesy title)"
+  },
+  {
+    "id": "word_0190",
+    "categoryIds": [
+      "lesson_1_conversation_2"
+    ],
+    "korean": "영국",
+    "english": "United Kingdom"
+  },
+  {
+    "id": "word_0191",
+    "categoryIds": [
+      "lesson_1_conversation_2"
+    ],
+    "korean": "영어",
+    "english": "the English language"
+  },
+  {
+    "id": "word_0192",
+    "categoryIds": [
+      "lesson_1_conversation_2"
+    ],
+    "korean": "이름",
+    "english": "name"
+  },
+  {
+    "id": "word_0193",
+    "categoryIds": [
+      "lesson_1_conversation_2"
+    ],
+    "korean": "일본",
+    "english": "Japan"
+  },
+  {
+    "id": "word_0194",
+    "categoryIds": [
+      "lesson_1_conversation_2"
+    ],
+    "korean": "중국",
+    "english": "China"
+  },
+  {
+    "id": "word_0195",
+    "categoryIds": [
+      "lesson_1_conversation_2"
+    ],
+    "korean": "클래스",
+    "english": "class"
+  },
+  {
+    "id": "word_0196",
+    "categoryIds": [
+      "lesson_1_conversation_2"
+    ],
+    "korean": "한국어",
+    "english": "the Korean language (= 한국말)"
+  },
+  {
+    "id": "word_0197",
+    "categoryIds": [
+      "lesson_1_conversation_2"
+    ],
+    "korean": "네",
+    "english": "yes / I see / okay"
+  },
+  {
+    "id": "word_0198",
+    "categoryIds": [
+      "lesson_1_conversation_2"
+    ],
+    "korean": "아니요",
+    "english": "no"
+  },
+  {
+    "id": "word_0199",
+    "categoryIds": [
+      "lesson_1_conversation_2"
+    ],
+    "korean": "이/가",
+    "english": "subject particle"
+  },
+  {
+    "id": "word_0200",
+    "categoryIds": [
+      "lesson_1_conversation_2"
+    ],
+    "korean": "그렇다",
+    "english": "to be so (“Is that right?”)"
+  },
+  {
+    "id": "word_0201",
+    "categoryIds": [
+      "lesson_1_conversation_2"
+    ],
+    "korean": "반갑다",
+    "english": "to be glad (“Glad to meet you”)"
+  },
+  {
+    "id": "word_0202",
+    "categoryIds": [
+      "lesson_1_conversation_2"
+    ],
+    "korean": "아니다",
+    "english": "to not be (negative copula)"
+  },
+  {
+    "id": "word_0203",
+    "categoryIds": [
+      "lesson_1_conversation_2"
+    ],
+    "korean": "뭐",
+    "english": "what (= 무엇)"
+  },
+  {
+    "id": "word_0204",
+    "categoryIds": [
+      "lesson_1_conversation_2"
+    ],
+    "korean": "아",
+    "english": "oh"
+  },
+  {
+    "id": "word_0205",
+    "categoryIds": [
+      "lesson_2_conversation_1"
+    ],
+    "korean": "가방",
+    "english": "bag"
+  },
+  {
+    "id": "word_0206",
+    "categoryIds": [
+      "lesson_2_conversation_1"
+    ],
+    "korean": "기숙사",
+    "english": "dormitory"
+  },
+  {
+    "id": "word_0207",
+    "categoryIds": [
+      "lesson_2_conversation_1"
+    ],
+    "korean": "대학교",
+    "english": "college / university"
+  },
+  {
+    "id": "word_0208",
+    "categoryIds": [
+      "lesson_2_conversation_1"
+    ],
+    "korean": "도서관",
+    "english": "library"
+  },
+  {
+    "id": "word_0209",
+    "categoryIds": [
+      "lesson_2_conversation_1"
+    ],
+    "korean": "유니온 빌딩",
+    "english": "Union Building"
+  },
+  {
+    "id": "word_0210",
+    "categoryIds": [
+      "lesson_2_conversation_1"
+    ],
+    "korean": "시계",
+    "english": "clock / watch"
+  },
+  {
+    "id": "word_0211",
+    "categoryIds": [
+      "lesson_2_conversation_1"
+    ],
+    "korean": "식당",
+    "english": "restaurant / cafeteria"
+  },
+  {
+    "id": "word_0212",
+    "categoryIds": [
+      "lesson_2_conversation_1"
+    ],
+    "korean": "안",
+    "english": "inside"
+  },
+  {
+    "id": "word_0213",
+    "categoryIds": [
+      "lesson_2_conversation_1"
+    ],
+    "korean": "앞",
+    "english": "front"
+  },
+  {
+    "id": "word_0214",
+    "categoryIds": [
+      "lesson_2_conversation_1"
+    ],
+    "korean": "뒤",
+    "english": "back / behind"
+  },
+  {
+    "id": "word_0215",
+    "categoryIds": [
+      "lesson_2_conversation_1"
+    ],
+    "korean": "옆",
+    "english": "side / beside"
+  },
+  {
+    "id": "word_0216",
+    "categoryIds": [
+      "lesson_2_conversation_1"
+    ],
+    "korean": "어디",
+    "english": "where"
+  },
+  {
+    "id": "word_0217",
+    "categoryIds": [
+      "lesson_2_conversation_1"
+    ],
+    "korean": "우체국",
+    "english": "post office"
+  },
+  {
+    "id": "word_0218",
+    "categoryIds": [
+      "lesson_2_conversation_1"
+    ],
+    "korean": "위",
+    "english": "top / above"
+  },
+  {
+    "id": "word_0219",
+    "categoryIds": [
+      "lesson_2_conversation_1"
+    ],
+    "korean": "밑",
+    "english": "bottom / below"
+  },
+  {
+    "id": "word_0220",
+    "categoryIds": [
+      "lesson_2_conversation_1"
+    ],
+    "korean": "의자",
+    "english": "chair"
+  },
+  {
+    "id": "word_0221",
+    "categoryIds": [
+      "lesson_2_conversation_1"
+    ],
+    "korean": "책",
+    "english": "book"
+  },
+  {
+    "id": "word_0222",
+    "categoryIds": [
+      "lesson_2_conversation_1"
+    ],
+    "korean": "책방",
+    "english": "bookstore"
+  },
+  {
+    "id": "word_0223",
+    "categoryIds": [
+      "lesson_2_conversation_1"
+    ],
+    "korean": "책상",
+    "english": "desk"
+  },
+  {
+    "id": "word_0224",
+    "categoryIds": [
+      "lesson_2_conversation_1"
+    ],
+    "korean": "캠퍼스",
+    "english": "campus"
+  },
+  {
+    "id": "word_0225",
+    "categoryIds": [
+      "lesson_2_conversation_1"
+    ],
+    "korean": "학교",
+    "english": "school"
+  },
+  {
+    "id": "word_0226",
+    "categoryIds": [
+      "lesson_2_conversation_1"
+    ],
+    "korean": "학생회관",
+    "english": "student center"
+  },
+  {
+    "id": "word_0227",
+    "categoryIds": [
+      "lesson_2_conversation_1"
+    ],
+    "korean": "층",
+    "english": "floor / layer (1층, 2층…)"
+  },
+  {
+    "id": "word_0228",
+    "categoryIds": [
+      "lesson_2_conversation_1"
+    ],
+    "korean": "있다",
+    "english": "to be / to exist"
+  },
+  {
+    "id": "word_0229",
+    "categoryIds": [
+      "lesson_2_conversation_1"
+    ],
+    "korean": "저어",
+    "english": "uh (hesitation)"
+  },
+  {
+    "id": "word_0230",
+    "categoryIds": [
+      "lesson_2_conversation_1"
+    ],
+    "korean": "에",
+    "english": "in / at / on (location particle)"
+  },
+  {
+    "id": "word_0231",
+    "categoryIds": [
+      "lesson_2_conversation_2"
+    ],
+    "korean": "숙제(하다)",
+    "english": "homework"
+  },
+  {
+    "id": "word_0232",
+    "categoryIds": [
+      "lesson_2_conversation_2"
+    ],
+    "korean": "아침",
+    "english": "breakfast / morning"
+  },
+  {
+    "id": "word_0233",
+    "categoryIds": [
+      "lesson_2_conversation_2"
+    ],
+    "korean": "음식",
+    "english": "food"
+  },
+  {
+    "id": "word_0234",
+    "categoryIds": [
+      "lesson_2_conversation_2"
+    ],
+    "korean": "커피",
+    "english": "coffee"
+  },
+  {
+    "id": "word_0235",
+    "categoryIds": [
+      "lesson_2_conversation_2"
+    ],
+    "korean": "괜찮다",
+    "english": "to be all right / okay"
+  },
+  {
+    "id": "word_0236",
+    "categoryIds": [
+      "lesson_2_conversation_2"
+    ],
+    "korean": "넓다",
+    "english": "to be spacious / wide"
+  },
+  {
+    "id": "word_0237",
+    "categoryIds": [
+      "lesson_2_conversation_2"
+    ],
+    "korean": "많다",
+    "english": "to be many / much"
+  },
+  {
+    "id": "word_0238",
+    "categoryIds": [
+      "lesson_2_conversation_2"
+    ],
+    "korean": "맛있다",
+    "english": "to be delicious"
+  },
+  {
+    "id": "word_0239",
+    "categoryIds": [
+      "lesson_2_conversation_2"
+    ],
+    "korean": "싸다",
+    "english": "to be cheap"
+  },
+  {
+    "id": "word_0240",
+    "categoryIds": [
+      "lesson_2_conversation_2"
+    ],
+    "korean": "어떻다",
+    "english": "to be how / what kind"
+  },
+  {
+    "id": "word_0241",
+    "categoryIds": [
+      "lesson_2_conversation_2"
+    ],
+    "korean": "좋다",
+    "english": "to be good / nice"
+  },
+  {
+    "id": "word_0242",
+    "categoryIds": [
+      "lesson_2_conversation_2"
+    ],
+    "korean": "크다",
+    "english": "to be big"
+  },
+  {
+    "id": "word_0243",
+    "categoryIds": [
+      "lesson_2_conversation_2"
+    ],
+    "korean": "아주",
+    "english": "very / really"
+  },
+  {
+    "id": "word_0244",
+    "categoryIds": [
+      "lesson_2_conversation_2"
+    ],
+    "korean": "참",
+    "english": "really / truly"
+  },
+  {
+    "id": "word_0245",
+    "categoryIds": [
+      "lesson_2_conversation_2"
+    ],
+    "korean": "가다",
+    "english": "to go"
+  },
+  {
+    "id": "word_0246",
+    "categoryIds": [
+      "lesson_2_conversation_2"
+    ],
+    "korean": "먹다",
+    "english": "to eat"
+  },
+  {
+    "id": "word_0247",
+    "categoryIds": [
+      "lesson_2_conversation_2"
+    ],
+    "korean": "앉다",
+    "english": "to sit"
+  },
+  {
+    "id": "word_0248",
+    "categoryIds": [
+      "lesson_2_conversation_2"
+    ],
+    "korean": "알다",
+    "english": "to know"
+  },
+  {
+    "id": "word_0249",
+    "categoryIds": [
+      "lesson_2_conversation_2"
+    ],
+    "korean": "하다",
+    "english": "to do"
+  },
+  {
+    "id": "word_0250",
+    "categoryIds": [
+      "lesson_2_conversation_2"
+    ],
+    "korean": "어",
+    "english": "oh"
+  },
+  {
+    "id": "word_0251",
+    "categoryIds": [
+      "lesson_2_conversation_2"
+    ],
+    "korean": "~어요/아요",
+    "english": "polite ending (dictionary last vowel ㅗ/ㅏ = ~아요)"
+  },
+  {
+    "id": "word_0252",
+    "categoryIds": [
+      "lesson_2_conversation_2"
+    ],
+    "korean": "그리고",
+    "english": "and"
+  },
+  {
+    "id": "word_0253",
+    "categoryIds": [
+      "lesson_2_conversation_2_verbs_and_adjectives"
+    ],
+    "korean": "가요",
+    "english": "go"
+  },
+  {
+    "id": "word_0254",
+    "categoryIds": [
+      "lesson_2_conversation_2_verbs_and_adjectives"
+    ],
+    "korean": "먹어요",
+    "english": "eat"
+  },
+  {
+    "id": "word_0255",
+    "categoryIds": [
+      "lesson_2_conversation_2_verbs_and_adjectives"
+    ],
+    "korean": "숙제해요",
+    "english": "do homework"
+  },
+  {
+    "id": "word_0256",
+    "categoryIds": [
+      "lesson_2_conversation_2_verbs_and_adjectives"
+    ],
+    "korean": "앉아요",
+    "english": "sit"
+  },
+  {
+    "id": "word_0257",
+    "categoryIds": [
+      "lesson_2_conversation_2_verbs_and_adjectives"
+    ],
+    "korean": "알아요",
+    "english": "know"
+  },
+  {
+    "id": "word_0258",
+    "categoryIds": [
+      "lesson_2_conversation_2_verbs_and_adjectives"
+    ],
+    "korean": "괜찮아요",
+    "english": "be all right / okay"
+  },
+  {
+    "id": "word_0259",
+    "categoryIds": [
+      "lesson_2_conversation_2_verbs_and_adjectives"
+    ],
+    "korean": "많아요",
+    "english": "be many / much"
+  },
+  {
+    "id": "word_0260",
+    "categoryIds": [
+      "lesson_2_conversation_2_verbs_and_adjectives"
+    ],
+    "korean": "맛있어요",
+    "english": "be delicious"
+  },
+  {
+    "id": "word_0261",
+    "categoryIds": [
+      "lesson_2_conversation_2_verbs_and_adjectives"
+    ],
+    "korean": "좋아요",
+    "english": "be good"
+  },
+  {
+    "id": "word_0262",
+    "categoryIds": [
+      "lesson_2_conversation_2_verbs_and_adjectives"
+    ],
+    "korean": "커요",
+    "english": "be big / large"
+  },
+  {
+    "id": "word_0263",
+    "categoryIds": [
+      "lesson_3_conversation_1"
+    ],
+    "korean": "경제학",
+    "english": "economics"
+  },
+  {
+    "id": "word_0264",
+    "categoryIds": [
+      "lesson_3_conversation_1"
+    ],
+    "korean": "교과서",
+    "english": "textbook"
+  },
+  {
+    "id": "word_0265",
+    "categoryIds": [
+      "lesson_3_conversation_1"
+    ],
+    "korean": "교실",
+    "english": "classroom"
+  },
+  {
+    "id": "word_0266",
+    "categoryIds": [
+      "lesson_3_conversation_1"
+    ],
+    "korean": "내일",
+    "english": "tomorrow"
+  },
+  {
+    "id": "word_0267",
+    "categoryIds": [
+      "lesson_3_conversation_1"
+    ],
+    "korean": "반",
+    "english": "class"
+  },
+  {
+    "id": "word_0268",
+    "categoryIds": [
+      "lesson_3_conversation_1"
+    ],
+    "korean": "사전",
+    "english": "dictionary"
+  },
+  {
+    "id": "word_0269",
+    "categoryIds": [
+      "lesson_3_conversation_1"
+    ],
+    "korean": "수업",
+    "english": "course / class"
+  },
+  {
+    "id": "word_0270",
+    "categoryIds": [
+      "lesson_3_conversation_1"
+    ],
+    "korean": "시간",
+    "english": "time"
+  },
+  {
+    "id": "word_0271",
+    "categoryIds": [
+      "lesson_3_conversation_1"
+    ],
+    "korean": "여자",
+    "english": "woman"
+  },
+  {
+    "id": "word_0272",
+    "categoryIds": [
+      "lesson_3_conversation_1"
+    ],
+    "korean": "오늘",
+    "english": "today"
+  },
+  {
+    "id": "word_0273",
+    "categoryIds": [
+      "lesson_3_conversation_1"
+    ],
+    "korean": "우산",
+    "english": "umbrella"
+  },
+  {
+    "id": "word_0274",
+    "categoryIds": [
+      "lesson_3_conversation_1"
+    ],
+    "korean": "질문",
+    "english": "question"
+  },
+  {
+    "id": "word_0275",
+    "categoryIds": [
+      "lesson_3_conversation_1"
+    ],
+    "korean": "집",
+    "english": "home / house"
+  },
+  {
+    "id": "word_0276",
+    "categoryIds": [
+      "lesson_3_conversation_1"
+    ],
+    "korean": "친구",
+    "english": "friend"
+  },
+  {
+    "id": "word_0277",
+    "categoryIds": [
+      "lesson_3_conversation_1"
+    ],
+    "korean": "컴퓨터",
+    "english": "computer"
+  },
+  {
+    "id": "word_0278",
+    "categoryIds": [
+      "lesson_3_conversation_1"
+    ],
+    "korean": "누구",
+    "english": "who"
+  },
+  {
+    "id": "word_0279",
+    "categoryIds": [
+      "lesson_3_conversation_1"
+    ],
+    "korean": "인사하다",
+    "english": "to greet"
+  },
+  {
+    "id": "word_0280",
+    "categoryIds": [
+      "lesson_3_conversation_1"
+    ],
+    "korean": "읽다",
+    "english": "to read"
+  },
+  {
+    "id": "word_0281",
+    "categoryIds": [
+      "lesson_3_conversation_1"
+    ],
+    "korean": "없다",
+    "english": "to not be / to not have"
+  },
+  {
+    "id": "word_0282",
+    "categoryIds": [
+      "lesson_3_conversation_1"
+    ],
+    "korean": "있다",
+    "english": "to be / to have"
+  },
+  {
+    "id": "word_0283",
+    "categoryIds": [
+      "lesson_3_conversation_1"
+    ],
+    "korean": "재미있다",
+    "english": "to be interesting / fun"
+  },
+  {
+    "id": "word_0284",
+    "categoryIds": [
+      "lesson_3_conversation_1"
+    ],
+    "korean": "그런데",
+    "english": "but / however"
+  },
+  {
+    "id": "word_0285",
+    "categoryIds": [
+      "lesson_3_conversation_1"
+    ],
+    "korean": "~(으)세요",
+    "english": "honorific polite ending"
+  },
+  {
+    "id": "word_0286",
+    "categoryIds": [
+      "lesson_3_conversation_2"
+    ],
+    "korean": "공부(하다)",
+    "english": "study"
+  },
+  {
+    "id": "word_0287",
+    "categoryIds": [
+      "lesson_3_conversation_2"
+    ],
+    "korean": "남자",
+    "english": "man"
+  },
+  {
+    "id": "word_0288",
+    "categoryIds": [
+      "lesson_3_conversation_2"
+    ],
+    "korean": "시험",
+    "english": "test / exam"
+  },
+  {
+    "id": "word_0289",
+    "categoryIds": [
+      "lesson_3_conversation_2"
+    ],
+    "korean": "역사",
+    "english": "history"
+  },
+  {
+    "id": "word_0290",
+    "categoryIds": [
+      "lesson_3_conversation_2"
+    ],
+    "korean": "주스",
+    "english": "juice"
+  },
+  {
+    "id": "word_0291",
+    "categoryIds": [
+      "lesson_3_conversation_2"
+    ],
+    "korean": "텔레비전",
+    "english": "television"
+  },
+  {
+    "id": "word_0292",
+    "categoryIds": [
+      "lesson_3_conversation_2"
+    ],
+    "korean": "마시다",
+    "english": "to drink"
+  },
+  {
+    "id": "word_0293",
+    "categoryIds": [
+      "lesson_3_conversation_2"
+    ],
+    "korean": "만나다",
+    "english": "to meet"
+  },
+  {
+    "id": "word_0294",
+    "categoryIds": [
+      "lesson_3_conversation_2"
+    ],
+    "korean": "보다",
+    "english": "to see / look / watch"
+  },
+  {
+    "id": "word_0295",
+    "categoryIds": [
+      "lesson_3_conversation_2"
+    ],
+    "korean": "지내다",
+    "english": "to get along"
+  },
+  {
+    "id": "word_0296",
+    "categoryIds": [
+      "lesson_3_conversation_2"
+    ],
+    "korean": "그래서",
+    "english": "so / therefore"
+  },
+  {
+    "id": "word_0297",
+    "categoryIds": [
+      "lesson_3_conversation_2"
+    ],
+    "korean": "그럼",
+    "english": "(if so) then"
+  },
+  {
+    "id": "word_0298",
+    "categoryIds": [
+      "lesson_3_conversation_2"
+    ],
+    "korean": "매일",
+    "english": "every day"
+  },
+  {
+    "id": "word_0299",
+    "categoryIds": [
+      "lesson_3_conversation_2"
+    ],
+    "korean": "어떻게",
+    "english": "how"
+  },
+  {
+    "id": "word_0300",
+    "categoryIds": [
+      "lesson_3_conversation_2"
+    ],
+    "korean": "열심히",
+    "english": "diligently"
+  },
+  {
+    "id": "word_0301",
+    "categoryIds": [
+      "lesson_3_conversation_2"
+    ],
+    "korean": "요즘",
+    "english": "these days"
+  },
+  {
+    "id": "word_0302",
+    "categoryIds": [
+      "lesson_3_conversation_2"
+    ],
+    "korean": "잘",
+    "english": "well"
+  },
+  {
+    "id": "word_0303",
+    "categoryIds": [
+      "lesson_3_conversation_2"
+    ],
+    "korean": "지금",
+    "english": "now"
+  },
+  {
+    "id": "word_0304",
+    "categoryIds": [
+      "lesson_3_conversation_2"
+    ],
+    "korean": "들",
+    "english": "plural particle"
+  },
+  {
+    "id": "word_0305",
+    "categoryIds": [
+      "lesson_3_conversation_2"
+    ],
+    "korean": "을/를",
+    "english": "object particle"
+  },
+  {
+    "id": "word_0306",
+    "categoryIds": [
+      "lesson_3_conversation_2"
+    ],
+    "korean": "맛없다",
+    "english": "to be tasteless / not delicious"
+  },
+  {
+    "id": "word_0307",
+    "categoryIds": [
+      "lesson_3_conversation_2"
+    ],
+    "korean": "재미없다",
+    "english": "to be uninteresting"
+  },
+  {
+    "id": "word_0308",
+    "categoryIds": [
+      "lesson_4_conversation_1"
+    ],
+    "korean": "개",
+    "english": "dog"
+  },
+  {
+    "id": "word_0309",
+    "categoryIds": [
+      "lesson_4_conversation_1"
+    ],
+    "korean": "고등학생",
+    "english": "high school student"
+  },
+  {
+    "id": "word_0310",
+    "categoryIds": [
+      "lesson_4_conversation_1"
+    ],
+    "korean": "남동생",
+    "english": "younger brother"
+  },
+  {
+    "id": "word_0311",
+    "categoryIds": [
+      "lesson_4_conversation_1"
+    ],
+    "korean": "대학원생",
+    "english": "graduate student"
+  },
+  {
+    "id": "word_0312",
+    "categoryIds": [
+      "lesson_4_conversation_1"
+    ],
+    "korean": "동생",
+    "english": "younger sibling"
+  },
+  {
+    "id": "word_0313",
+    "categoryIds": [
+      "lesson_4_conversation_1"
+    ],
+    "korean": "보스톤",
+    "english": "Boston"
+  },
+  {
+    "id": "word_0314",
+    "categoryIds": [
+      "lesson_4_conversation_1"
+    ],
+    "korean": "부모님",
+    "english": "parents"
+  },
+  {
+    "id": "word_0315",
+    "categoryIds": [
+      "lesson_4_conversation_1"
+    ],
+    "korean": "아버지",
+    "english": "father"
+  },
+  {
+    "id": "word_0316",
+    "categoryIds": [
+      "lesson_4_conversation_1"
+    ],
+    "korean": "어머니",
+    "english": "mother"
+  },
+  {
+    "id": "word_0317",
+    "categoryIds": [
+      "lesson_4_conversation_1"
+    ],
+    "korean": "여동생",
+    "english": "younger sister"
+  },
+  {
+    "id": "word_0318",
+    "categoryIds": [
+      "lesson_4_conversation_1"
+    ],
+    "korean": "오빠",
+    "english": "older brother (female speaker)"
+  },
+  {
+    "id": "word_0319",
+    "categoryIds": [
+      "lesson_4_conversation_1"
+    ],
+    "korean": "형",
+    "english": "older brother (male speaker)"
+  },
+  {
+    "id": "word_0320",
+    "categoryIds": [
+      "lesson_4_conversation_1"
+    ],
+    "korean": "홍콩",
+    "english": "Hong Kong"
+  },
+  {
+    "id": "word_0321",
+    "categoryIds": [
+      "lesson_4_conversation_1"
+    ],
+    "korean": "몇",
+    "english": "how many / what (with counter)"
+  },
+  {
+    "id": "word_0322",
+    "categoryIds": [
+      "lesson_4_conversation_1"
+    ],
+    "korean": "개 (counter)",
+    "english": "item / thing"
+  },
+  {
+    "id": "word_0323",
+    "categoryIds": [
+      "lesson_4_conversation_1"
+    ],
+    "korean": "권",
+    "english": "volume (books)"
+  },
+  {
+    "id": "word_0324",
+    "categoryIds": [
+      "lesson_4_conversation_1"
+    ],
+    "korean": "년",
+    "english": "year"
+  },
+  {
+    "id": "word_0325",
+    "categoryIds": [
+      "lesson_4_conversation_1"
+    ],
+    "korean": "달",
+    "english": "month"
+  },
+  {
+    "id": "word_0326",
+    "categoryIds": [
+      "lesson_4_conversation_1"
+    ],
+    "korean": "달러",
+    "english": "dollar"
+  },
+  {
+    "id": "word_0327",
+    "categoryIds": [
+      "lesson_4_conversation_1"
+    ],
+    "korean": "마리",
+    "english": "animal counter"
+  },
+  {
+    "id": "word_0328",
+    "categoryIds": [
+      "lesson_4_conversation_1"
+    ],
+    "korean": "명",
+    "english": "people counter"
+  },
+  {
+    "id": "word_0329",
+    "categoryIds": [
+      "lesson_4_conversation_1"
+    ],
+    "korean": "원 (₩)",
+    "english": "won (Korean currency)"
+  },
+  {
+    "id": "word_0330",
+    "categoryIds": [
+      "lesson_4_conversation_1"
+    ],
+    "korean": "월",
+    "english": "month (calendar)"
+  },
+  {
+    "id": "word_0331",
+    "categoryIds": [
+      "lesson_4_conversation_1"
+    ],
+    "korean": "일",
+    "english": "day"
+  },
+  {
+    "id": "word_0332",
+    "categoryIds": [
+      "lesson_4_conversation_1"
+    ],
+    "korean": "두",
+    "english": "two (with counter)"
+  },
+  {
+    "id": "word_0333",
+    "categoryIds": [
+      "lesson_4_conversation_1"
+    ],
+    "korean": "한",
+    "english": "one (with counter)"
+  },
+  {
+    "id": "word_0334",
+    "categoryIds": [
+      "lesson_4_conversation_1"
+    ],
+    "korean": "계시다",
+    "english": "to be / stay (honorific existence)"
+  },
+  {
+    "id": "word_0335",
+    "categoryIds": [
+      "lesson_4_conversation_1"
+    ],
+    "korean": "하고",
+    "english": "and (with nouns)"
+  },
+  {
+    "id": "word_0336",
+    "categoryIds": [
+      "counting"
+    ],
+    "korean": "알마예요?",
+    "english": "How much?"
+  },
+  {
+    "id": "word_0337",
+    "categoryIds": [
+      "counting"
+    ],
+    "korean": "몇 ______ 이에요?",
+    "english": "How many ____?"
+  },
+  {
+    "id": "word_0338",
+    "categoryIds": [
+      "counting"
+    ],
+    "korean": "명/사람",
+    "english": "Native Korean - people"
+  },
+  {
+    "id": "word_0339",
+    "categoryIds": [
+      "counting"
+    ],
+    "korean": "마리",
+    "english": "Native Korean - animals"
+  },
+  {
+    "id": "word_0340",
+    "categoryIds": [
+      "counting"
+    ],
+    "korean": "개",
+    "english": "Native Korean - items"
+  },
+  {
+    "id": "word_0341",
+    "categoryIds": [
+      "counting"
+    ],
+    "korean": "권",
+    "english": "Native Korean - volumes"
+  },
+  {
+    "id": "word_0342",
+    "categoryIds": [
+      "counting"
+    ],
+    "korean": "과",
+    "english": "Native Korean - lessons (for counting)"
+  },
+  {
+    "id": "word_0343",
+    "categoryIds": [
+      "counting"
+    ],
+    "korean": "시간",
+    "english": "Native Korean - hours (for duration)"
+  },
+  {
+    "id": "word_0344",
+    "categoryIds": [
+      "counting"
+    ],
+    "korean": "달",
+    "english": "Native Korean - months"
+  },
+  {
+    "id": "word_0345",
+    "categoryIds": [
+      "counting"
+    ],
+    "korean": "층",
+    "english": "Sino Korean - floors, layers"
+  },
+  {
+    "id": "word_0346",
+    "categoryIds": [
+      "counting"
+    ],
+    "korean": "과",
+    "english": "Sino Korean - lesson number"
+  },
+  {
+    "id": "word_0347",
+    "categoryIds": [
+      "counting"
+    ],
+    "korean": "원",
+    "english": "Sino Korean - won (Korean currency)"
+  },
+  {
+    "id": "word_0348",
+    "categoryIds": [
+      "counting"
+    ],
+    "korean": "학년",
+    "english": "Sino Korean - school year, grade"
+  },
+  {
+    "id": "word_0349",
+    "categoryIds": [
+      "counting"
+    ],
+    "korean": "년",
+    "english": "Sino Korean - year"
+  },
+  {
+    "id": "word_0350",
+    "categoryIds": [
+      "counting"
+    ],
+    "korean": "월",
+    "english": "Sino Korean - month (for date)"
+  },
+  {
+    "id": "word_0351",
+    "categoryIds": [
+      "counting"
+    ],
+    "korean": "일",
+    "english": "Sino Korean - day (for date)"
+  },
+  {
+    "id": "word_0352",
+    "categoryIds": [
+      "lesson_4_conversation_2"
+    ],
+    "korean": "거",
+    "english": "thing (contraction of 것)"
+  },
+  {
+    "id": "word_0353",
+    "categoryIds": [
+      "lesson_4_conversation_2"
+    ],
+    "korean": "누나",
+    "english": "older sister (male speaker)"
+  },
+  {
+    "id": "word_0354",
+    "categoryIds": [
+      "lesson_4_conversation_2"
+    ],
+    "korean": "뉴욕",
+    "english": "New York"
+  },
+  {
+    "id": "word_0355",
+    "categoryIds": [
+      "lesson_4_conversation_2"
+    ],
+    "korean": "룸메이트",
+    "english": "roommate"
+  },
+  {
+    "id": "word_0356",
+    "categoryIds": [
+      "lesson_4_conversation_2"
+    ],
+    "korean": "방",
+    "english": "room"
+  },
+  {
+    "id": "word_0357",
+    "categoryIds": [
+      "lesson_4_conversation_2"
+    ],
+    "korean": "사이",
+    "english": "relationship / between"
+  },
+  {
+    "id": "word_0358",
+    "categoryIds": [
+      "lesson_4_conversation_2"
+    ],
+    "korean": "생물학",
+    "english": "biology"
+  },
+  {
+    "id": "word_0359",
+    "categoryIds": [
+      "lesson_4_conversation_2"
+    ],
+    "korean": "아파트",
+    "english": "apartment"
+  },
+  {
+    "id": "word_0360",
+    "categoryIds": [
+      "lesson_4_conversation_2"
+    ],
+    "korean": "언니",
+    "english": "older sister (female speaker)"
+  },
+  {
+    "id": "word_0361",
+    "categoryIds": [
+      "lesson_4_conversation_2"
+    ],
+    "korean": "로스앤젤레스",
+    "english": "Los Angeles (L.A.)"
+  },
+  {
+    "id": "word_0362",
+    "categoryIds": [
+      "lesson_4_conversation_2"
+    ],
+    "korean": "하와이",
+    "english": "Hawaii"
+  },
+  {
+    "id": "word_0363",
+    "categoryIds": [
+      "lesson_4_conversation_2"
+    ],
+    "korean": "만",
+    "english": "only"
+  },
+  {
+    "id": "word_0364",
+    "categoryIds": [
+      "lesson_4_conversation_2"
+    ],
+    "korean": "의",
+    "english": "of / ’s"
+  },
+  {
+    "id": "word_0365",
+    "categoryIds": [
+      "lesson_4_conversation_2"
+    ],
+    "korean": "고맙다",
+    "english": "to be thankful"
+  },
+  {
+    "id": "word_0366",
+    "categoryIds": [
+      "lesson_4_conversation_2"
+    ],
+    "korean": "나쁘다",
+    "english": "to be bad"
+  },
+  {
+    "id": "word_0367",
+    "categoryIds": [
+      "lesson_4_conversation_2"
+    ],
+    "korean": "비싸다",
+    "english": "to be expensive"
+  },
+  {
+    "id": "word_0368",
+    "categoryIds": [
+      "lesson_4_conversation_2"
+    ],
+    "korean": "예쁘다",
+    "english": "to be pretty"
+  },
+  {
+    "id": "word_0369",
+    "categoryIds": [
+      "lesson_4_conversation_2"
+    ],
+    "korean": "작다",
+    "english": "to be small"
+  },
+  {
+    "id": "word_0370",
+    "categoryIds": [
+      "lesson_4_conversation_2"
+    ],
+    "korean": "배우다",
+    "english": "to learn"
+  },
+  {
+    "id": "word_0371",
+    "categoryIds": [
+      "lesson_4_conversation_2"
+    ],
+    "korean": "오다",
+    "english": "to come"
+  },
+  {
+    "id": "word_0372",
+    "categoryIds": [
+      "lesson_4_conversation_2"
+    ],
+    "korean": "자다",
+    "english": "to sleep"
+  },
+  {
+    "id": "word_0373",
+    "categoryIds": [
+      "lesson_4_conversation_2"
+    ],
+    "korean": "주다",
+    "english": "to give"
+  },
+  {
+    "id": "word_0374",
+    "categoryIds": [
+      "lesson_4_conversation_2"
+    ],
+    "korean": "저희",
+    "english": "we / us / our (humble)"
+  },
+  {
+    "id": "word_0375",
+    "categoryIds": [
+      "lesson_4_conversation_2"
+    ],
+    "korean": "이거",
+    "english": "this"
+  },
+  {
+    "id": "word_0376",
+    "categoryIds": [
+      "lesson_4_conversation_2"
+    ],
+    "korean": "제",
+    "english": "my (humble)"
+  },
+  {
+    "id": "word_0377",
+    "categoryIds": [
+      "lesson_5_conversation_1"
+    ],
+    "korean": "공원",
+    "english": "park"
+  },
+  {
+    "id": "word_0378",
+    "categoryIds": [
+      "lesson_5_conversation_1"
+    ],
+    "korean": "랩",
+    "english": "lab"
+  },
+  {
+    "id": "word_0379",
+    "categoryIds": [
+      "lesson_5_conversation_1"
+    ],
+    "korean": "백화점",
+    "english": "department store"
+  },
+  {
+    "id": "word_0380",
+    "categoryIds": [
+      "lesson_5_conversation_1"
+    ],
+    "korean": "생일",
+    "english": "birthday"
+  },
+  {
+    "id": "word_0381",
+    "categoryIds": [
+      "lesson_5_conversation_1"
+    ],
+    "korean": "서점",
+    "english": "bookstore"
+  },
+  {
+    "id": "word_0382",
+    "categoryIds": [
+      "lesson_5_conversation_1"
+    ],
+    "korean": "선물(하다)",
+    "english": "present / gift"
+  },
+  {
+    "id": "word_0383",
+    "categoryIds": [
+      "lesson_5_conversation_1"
+    ],
+    "korean": "쇼핑(하다)",
+    "english": "shopping"
+  },
+  {
+    "id": "word_0384",
+    "categoryIds": [
+      "lesson_5_conversation_1"
+    ],
+    "korean": "연습(하다)",
+    "english": "practice"
+  },
+  {
+    "id": "word_0385",
+    "categoryIds": [
+      "lesson_5_conversation_1"
+    ],
+    "korean": "오래간만",
+    "english": "after a long time"
+  },
+  {
+    "id": "word_0386",
+    "categoryIds": [
+      "lesson_5_conversation_1"
+    ],
+    "korean": "운동(하다)",
+    "english": "exercise"
+  },
+  {
+    "id": "word_0387",
+    "categoryIds": [
+      "lesson_5_conversation_1"
+    ],
+    "korean": "일(하다)",
+    "english": "work"
+  },
+  {
+    "id": "word_0388",
+    "categoryIds": [
+      "lesson_5_conversation_1"
+    ],
+    "korean": "저녁",
+    "english": "evening / dinner"
+  },
+  {
+    "id": "word_0389",
+    "categoryIds": [
+      "lesson_5_conversation_1"
+    ],
+    "korean": "점심",
+    "english": "lunch"
+  },
+  {
+    "id": "word_0390",
+    "categoryIds": [
+      "lesson_5_conversation_1"
+    ],
+    "korean": "커피숍",
+    "english": "coffee shop / café"
+  },
+  {
+    "id": "word_0391",
+    "categoryIds": [
+      "lesson_5_conversation_1"
+    ],
+    "korean": "테니스",
+    "english": "tennis"
+  },
+  {
+    "id": "word_0392",
+    "categoryIds": [
+      "lesson_5_conversation_1"
+    ],
+    "korean": "햄버거",
+    "english": "hamburger"
+  },
+  {
+    "id": "word_0393",
+    "categoryIds": [
+      "lesson_5_conversation_1"
+    ],
+    "korean": "가르치다",
+    "english": "to teach"
+  },
+  {
+    "id": "word_0394",
+    "categoryIds": [
+      "lesson_5_conversation_1"
+    ],
+    "korean": "사다",
+    "english": "to buy"
+  },
+  {
+    "id": "word_0395",
+    "categoryIds": [
+      "lesson_5_conversation_1"
+    ],
+    "korean": "치다",
+    "english": "to play (tennis)"
+  },
+  {
+    "id": "word_0396",
+    "categoryIds": [
+      "lesson_5_conversation_1"
+    ],
+    "korean": "에",
+    "english": "to (destination)"
+  },
+  {
+    "id": "word_0397",
+    "categoryIds": [
+      "lesson_5_conversation_1"
+    ],
+    "korean": "에서",
+    "english": "in / at (location of action)"
+  },
+  {
+    "id": "word_0398",
+    "categoryIds": [
+      "lesson_5_conversation_1"
+    ],
+    "korean": "안녕히",
+    "english": "peacefully / goodbye"
+  },
+  {
+    "id": "word_0399",
+    "categoryIds": [
+      "lesson_5_conversation_1"
+    ],
+    "korean": "그런데",
+    "english": "by the way / but"
+  }
+]
